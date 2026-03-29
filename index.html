@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ShreyEstate — Premium Real Estate</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+  <div class="nav-logo">Shrey<span>Estate</span></div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#" data-page="home">Home</a></li>
+    <li><a href="#" data-page="properties">Properties</a></li>
+    <li><a href="#" data-page="projects">Our Projects</a></li>
+    <li><a href="#" data-page="about">About Us</a></li>
+    <li><a href="#" data-page="blog">Blog</a></li>
+    <li><a href="#" data-page="contact" class="nav-cta">Contact</a></li>
+  </ul>
+  <div class="nav-toggle" id="navToggle">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ============================== PAGE: HOME ============================== -->
+<div id="home" class="page">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-img">
+      <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1800&q=80" alt="Luxury Building" />
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">Premium Real Estate Since 2004</div>
+      <h1 class="hero-title">
+        Find Your <strong>Dream<br/>Property</strong>
+      </h1>
+      <p class="hero-sub">We curate the world's most exceptional properties — from skyline penthouses to waterfront villas. Luxury, redefined.</p>
+      <div class="hero-actions">
+        <a href="#" class="btn btn-gold" data-page="properties">Explore Properties →</a>
+        <a href="#" class="btn btn-outline" data-page="about">About Us</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="hero-stat-n">2,400+</div>
+          <div class="hero-stat-l">Properties Sold</div>
+        </div>
+        <div>
+          <div class="hero-stat-n">18+</div>
+          <div class="hero-stat-l">Years Experience</div>
+        </div>
+        <div>
+          <div class="hero-stat-n">98%</div>
+          <div class="hero-stat-l">Client Satisfaction</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEARCH BAR -->
+  <div class="search-wrap">
+    <div class="search-bar">
+      <div class="search-field">
+        <div class="search-label">Location</div>
+        <input class="search-input" placeholder="City, neighborhood..." />
+      </div>
+      <div class="search-field">
+        <div class="search-label">Property Type</div>
+        <select class="search-input">
+          <option>All Types</option>
+          <option>Apartment</option>
+          <option>Villa</option>
+          <option>Penthouse</option>
+          <option>Commercial</option>
+        </select>
+      </div>
+      <div class="search-field">
+        <div class="search-label">Price Range</div>
+        <select class="search-input">
+          <option>Any Price</option>
+          <option>Under $500K</option>
+          <option>$500K – $1M</option>
+          <option>$1M – $5M</option>
+          <option>$5M+</option>
+        </select>
+      </div>
+      <div class="search-field">
+        <div class="search-label">Bedrooms</div>
+        <select class="search-input">
+          <option>Any</option>
+          <option>1+</option>
+          <option>2+</option>
+          <option>3+</option>
+          <option>4+</option>
+        </select>
+      </div>
+      <button class="btn btn-gold" onclick="navigateTo('properties')">Search →</button>
+    </div>
+  </div>
+
+  <!-- FEATURED PROPERTIES -->
+  <section class="section">
+    <div class="flex-between mb48">
+      <div>
+        <div class="section-label">Hand-Picked</div>
+        <h2 class="section-title">Featured <em>Properties</em></h2>
+        <p class="section-desc">Our team selects only the finest listings across the globe.</p>
+      </div>
+      <a href="#" class="btn btn-outline" data-page="properties">View All →</a>
+    </div>
+    <div class="g3">
+      <div class="prop-card" data-type="villa">
+        <div class="prop-img"><img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?w=600&q=80" alt="" /><span class="prop-badge">Featured</span></div>
+        <div class="prop-body">
+          <div class="prop-price">$4,250,000</div>
+          <div class="prop-name">Skyline Penthouse</div>
+          <div class="prop-loc">📍 Manhattan, New York</div>
+          <div class="prop-stats">
+            <span class="prop-stat">🛏 4 Beds</span>
+            <span class="prop-stat">🛁 3 Baths</span>
+            <span class="prop-stat">📐 3,200 sqft</span>
+          </div>
+        </div>
+      </div>
+      <div class="prop-card" data-type="apartment">
+        <div class="prop-img"><img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&q=80" alt="" /><span class="prop-badge">New</span></div>
+        <div class="prop-body">
+          <div class="prop-price">$1,890,000</div>
+          <div class="prop-name">Harbor View Residence</div>
+          <div class="prop-loc">📍 Miami Beach, FL</div>
+          <div class="prop-stats">
+            <span class="prop-stat">🛏 3 Beds</span>
+            <span class="prop-stat">🛁 2 Baths</span>
+            <span class="prop-stat">📐 2,100 sqft</span>
+          </div>
+        </div>
+      </div>
+      <div class="prop-card" data-type="villa">
+        <div class="prop-img"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80" alt="" /><span class="prop-badge">Exclusive</span></div>
+        <div class="prop-body">
+          <div class="prop-price">$7,500,000</div>
+          <div class="prop-name">The Grand Villa</div>
+          <div class="prop-loc">📍 Beverly Hills, CA</div>
+          <div class="prop-stats">
+            <span class="prop-stat">🛏 6 Beds</span>
+            <span class="prop-stat">🛁 5 Baths</span>
+            <span class="prop-stat">📐 6,800 sqft</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAND -->
+  <div class="full-bg section-sm">
+    <div style="padding:0 60px">
+      <div class="g4">
+        <div class="stat-box"><div class="stat-n">2,400+</div><div class="stat-l">Properties Sold</div></div>
+        <div class="stat-box"><div class="stat-n">340+</div><div class="stat-l">Active Listings</div></div>
+        <div class="stat-box"><div class="stat-n">18+</div><div class="stat-l">Years Experience</div></div>
+        <div class="stat-box"><div class="stat-n">96%</div><div class="stat-l">Client Retention</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- AWARDS -->
+  <section class="section">
+    <div class="section-label">Recognition</div>
+    <h2 class="section-title mb32">Our <em>Achievements</em></h2>
+    <div class="g4">
+      <div class="bg-card pad24" style="text-align:center">
+        <div style="font-size:2.2rem;margin-bottom:12px">🏆</div>
+        <div style="font-size:0.88rem;font-weight:500;color:var(--color-white);margin-bottom:4px">Best Luxury Broker</div>
+        <div style="font-size:0.74rem;color:var(--color-gold)">Forbes Real Estate</div>
+        <div style="font-size:0.68rem;color:var(--color-muted);margin-top:4px">2023</div>
+      </div>
+      <div class="bg-card pad24" style="text-align:center">
+        <div style="font-size:2.2rem;margin-bottom:12px">⭐</div>
+        <div style="font-size:0.88rem;font-weight:500;color:var(--color-white);margin-bottom:4px">5-Star Agency</div>
+        <div style="font-size:0.74rem;color:var(--color-gold)">Luxury Homes Network</div>
+        <div style="font-size:0.68rem;color:var(--color-muted);margin-top:4px">2022 & 2023</div>
+      </div>
+      <div class="bg-card pad24" style="text-align:center">
+        <div style="font-size:2.2rem;margin-bottom:12px">🥇</div>
+        <div style="font-size:0.88rem;font-weight:500;color:var(--color-white);margin-bottom:4px">#1 Sales Volume</div>
+        <div style="font-size:0.74rem;color:var(--color-gold)">National Association</div>
+        <div style="font-size:0.68rem;color:var(--color-muted);margin-top:4px">2021–2023</div>
+      </div>
+      <div class="bg-card pad24" style="text-align:center">
+        <div style="font-size:2.2rem;margin-bottom:12px">🌟</div>
+        <div style="font-size:0.88rem;font-weight:500;color:var(--color-white);margin-bottom:4px">Excellence Award</div>
+        <div style="font-size:0.74rem;color:var(--color-gold)">Real Estate Institute</div>
+        <div style="font-size:0.68rem;color:var(--color-muted);margin-top:4px">2023</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section full-bg">
+    <div class="section-label">What Clients Say</div>
+    <h2 class="section-title mb48">Client <em>Testimonials</em></h2>
+    <div class="g3">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Working with ShreyEstate was an absolute pleasure. They found us our dream home in just two weeks. Professionalism beyond compare."</p>
+        <div class="testi-author">
+          <div class="testi-av"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="" /></div>
+          <div><div class="testi-name">Sarah Mitchell</div><div class="testi-role">CEO, Tech Ventures</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Exceptional service from start to finish. The team's knowledge of luxury properties is unmatched. Highly recommend."</p>
+        <div class="testi-author">
+          <div class="testi-av"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="" /></div>
+          <div><div class="testi-name">James Thornton</div><div class="testi-role">Investment Banker</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"They handled every detail impeccably. We got top dollar for our penthouse in record time. A truly elite real estate experience."</p>
+        <div class="testi-author">
+          <div class="testi-av"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="" /></div>
+          <div><div class="testi-name">Elena Vasquez</div><div class="testi-role">Architect & Designer</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG PREVIEW -->
+  <section class="section">
+    <div class="flex-between mb48">
+      <div>
+        <div class="section-label">Insights</div>
+        <h2 class="section-title">Latest <em>News</em></h2>
+      </div>
+      <a href="#" class="btn btn-outline" data-page="blog">All Articles →</a>
+    </div>
+    <div class="g3">
+      <div class="blog-card">
+        <div class="blog-img"><img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&q=80" alt="" /></div>
+        <div class="blog-body">
+          <div class="blog-cat">Market Trends</div>
+          <div class="blog-ttl">Luxury Real Estate Market Outlook for 2025</div>
+          <div class="blog-meta">March 15, 2025 · 5 min read</div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-img"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80" alt="" /></div>
+        <div class="blog-body">
+          <div class="blog-cat">Interior Design</div>
+          <div class="blog-ttl">Top 10 Interior Trends Shaping Luxury Homes</div>
+          <div class="blog-meta">March 8, 2025 · 4 min read</div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-img"><img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=600&q=80" alt="" /></div>
+        <div class="blog-body">
+          <div class="blog-cat">Investment</div>
+          <div class="blog-ttl">Why Prime Real Estate Remains the Safest Investment</div>
+          <div class="blog-meta">February 28, 2025 · 6 min read</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="section full-bg" style="text-align:center">
+    <div class="section-label" style="justify-content:center">Stay Informed</div>
+    <h2 class="section-title" style="margin:0 auto 16px">Get Exclusive <em>Listings</em></h2>
+    <p class="section-desc" style="margin:0 auto 36px">Join 12,000+ subscribers who receive our curated luxury listings and market insights first.</p>
+    <form style="display:flex;gap:12px;max-width:460px;margin:0 auto" onsubmit="submitNewsletter(event)">
+      <input class="form-in" placeholder="Your email address" style="flex:1" required />
+      <button class="btn btn-gold" type="submit">Subscribe</button>
+    </form>
+  </section>
+</div>
+
+<!-- ============================== PAGE: PROPERTIES ============================== -->
+<div id="properties" class="page">
+  <section class="section">
+    <div class="section-label">Browse</div>
+    <h2 class="section-title mb32">All <em>Properties</em></h2>
+
+    <!-- Search + Filter -->
+    <div class="bg-card pad24 mb32" style="display:flex;gap:16px;flex-wrap:wrap;align-items:flex-end">
+      <div style="flex:1;min-width:140px">
+        <div class="form-lbl">Search</div>
+        <input class="form-in" placeholder="Search property..." />
+      </div>
+      <div style="flex:1;min-width:140px">
+        <div class="form-lbl">Location</div>
+        <select class="form-sel"><option>All Cities</option><option>New York</option><option>Miami</option><option>Los Angeles</option><option>Chicago</option></select>
+      </div>
+      <div style="flex:1;min-width:120px">
+        <div class="form-lbl">Price</div>
+        <select class="form-sel"><option>Any</option><option>Under $1M</option><option>$1M–$3M</option><option>$3M–$5M</option><option>$5M+</option></select>
+      </div>
+      <button class="btn btn-gold">Apply Filters</button>
+    </div>
+
+    <div class="ftabs">
+      <button class="ftab active" data-filter="all">All Types</button>
+      <button class="ftab" data-filter="apartment">Apartment</button>
+      <button class="ftab" data-filter="villa">Villa</button>
+      <button class="ftab" data-filter="penthouse">Penthouse</button>
+      <button class="ftab" data-filter="commercial">Commercial</button>
+    </div>
+
+    <div class="g3">
+      <div class="prop-card" data-type="villa"><div class="prop-img"><img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?w=600&q=80" alt="" /><span class="prop-badge">Featured</span></div><div class="prop-body"><div class="prop-price">$4,250,000</div><div class="prop-name">Skyline Penthouse</div><div class="prop-loc">📍 Manhattan, New York</div><div class="prop-stats"><span class="prop-stat">🛏 4 Beds</span><span class="prop-stat">🛁 3 Baths</span><span class="prop-stat">📐 3,200 sqft</span></div></div></div>
+      <div class="prop-card" data-type="apartment"><div class="prop-img"><img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&q=80" alt="" /><span class="prop-badge">New</span></div><div class="prop-body"><div class="prop-price">$1,890,000</div><div class="prop-name">Harbor View Residence</div><div class="prop-loc">📍 Miami Beach, FL</div><div class="prop-stats"><span class="prop-stat">🛏 3 Beds</span><span class="prop-stat">🛁 2 Baths</span><span class="prop-stat">📐 2,100 sqft</span></div></div></div>
+      <div class="prop-card" data-type="villa"><div class="prop-img"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80" alt="" /><span class="prop-badge">Exclusive</span></div><div class="prop-body"><div class="prop-price">$7,500,000</div><div class="prop-name">The Grand Villa</div><div class="prop-loc">📍 Beverly Hills, CA</div><div class="prop-stats"><span class="prop-stat">🛏 6 Beds</span><span class="prop-stat">🛁 5 Baths</span><span class="prop-stat">📐 6,800 sqft</span></div></div></div>
+      <div class="prop-card" data-type="penthouse"><div class="prop-img"><img src="https://images.unsplash.com/photo-1567767292278-a4f21aa2d36e?w=600&q=80" alt="" /><span class="prop-badge">Hot</span></div><div class="prop-body"><div class="prop-price">$3,100,000</div><div class="prop-name">Cloud Nine Penthouse</div><div class="prop-loc">📍 Chicago, IL</div><div class="prop-stats"><span class="prop-stat">🛏 3 Beds</span><span class="prop-stat">🛁 3 Baths</span><span class="prop-stat">📐 2,800 sqft</span></div></div></div>
+      <div class="prop-card" data-type="apartment"><div class="prop-img"><img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=600&q=80" alt="" /><span class="prop-badge">New</span></div><div class="prop-body"><div class="prop-price">$985,000</div><div class="prop-name">Midtown Loft</div><div class="prop-loc">📍 Manhattan, NY</div><div class="prop-stats"><span class="prop-stat">🛏 2 Beds</span><span class="prop-stat">🛁 2 Baths</span><span class="prop-stat">📐 1,400 sqft</span></div></div></div>
+      <div class="prop-card" data-type="commercial"><div class="prop-img"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=80" alt="" /><span class="prop-badge">Investment</span></div><div class="prop-body"><div class="prop-price">$12,000,000</div><div class="prop-name">Corporate Tower Suite</div><div class="prop-loc">📍 Downtown Chicago</div><div class="prop-stats"><span class="prop-stat">🏢 Office</span><span class="prop-stat">📐 8,500 sqft</span><span class="prop-stat">🅿 10 Parking</span></div></div></div>
+      <div class="prop-card" data-type="villa"><div class="prop-img"><img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=80" alt="" /><span class="prop-badge">Luxury</span></div><div class="prop-body"><div class="prop-price">$5,750,000</div><div class="prop-name">Oceanfront Estate</div><div class="prop-loc">📍 Malibu, CA</div><div class="prop-stats"><span class="prop-stat">🛏 5 Beds</span><span class="prop-stat">🛁 4 Baths</span><span class="prop-stat">📐 5,200 sqft</span></div></div></div>
+      <div class="prop-card" data-type="apartment"><div class="prop-img"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="" /></div><div class="prop-body"><div class="prop-price">$1,200,000</div><div class="prop-name">Garden View Flat</div><div class="prop-loc">📍 Brooklyn, NY</div><div class="prop-stats"><span class="prop-stat">🛏 2 Beds</span><span class="prop-stat">🛁 2 Baths</span><span class="prop-stat">📐 1,100 sqft</span></div></div></div>
+      <div class="prop-card" data-type="penthouse"><div class="prop-img"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&q=80" alt="" /><span class="prop-badge">New</span></div><div class="prop-body"><div class="prop-price">$2,800,000</div><div class="prop-name">Sunset Terrace</div><div class="prop-loc">📍 Los Angeles, CA</div><div class="prop-stats"><span class="prop-stat">🛏 3 Beds</span><span class="prop-stat">🛁 3 Baths</span><span class="prop-stat">📐 2,400 sqft</span></div></div></div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================== PAGE: PROJECTS ============================== -->
+<div id="projects" class="page">
+  <section class="section">
+    <div class="section-label">Portfolio</div>
+    <h2 class="section-title mb16">Our <em>Projects</em></h2>
+    <p class="section-desc mb48">From master-planned communities to iconic skyscrapers, we deliver landmark developments.</p>
+
+    <div class="ftabs">
+      <button class="ftab active" data-filter="all">All</button>
+      <button class="ftab" data-filter="residential">Residential</button>
+      <button class="ftab" data-filter="commercial-p">Commercial</button>
+      <button class="ftab" data-filter="mixed">Mixed-Use</button>
+    </div>
+
+    <div class="g3 mb48">
+      <div class="prop-card" data-type="residential">
+        <div class="prop-img" style="height:250px"><img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=600&q=80" alt="" /><span class="prop-badge">Completed</span></div>
+        <div class="prop-body">
+          <div class="prop-name" style="font-size:1.05rem">The Meridian Towers</div>
+          <div class="prop-loc">📍 Chicago, Illinois</div>
+          <p class="text-muted mt16">Twin 42-story luxury residential towers with 380 units and world-class amenities.</p>
+          <div class="prop-stats" style="margin-top:16px"><span class="prop-stat">🏗 2022</span><span class="prop-stat">🏢 42 Floors</span><span class="prop-stat">🏠 380 Units</span></div>
+        </div>
+      </div>
+      <div class="prop-card" data-type="commercial-p">
+        <div class="prop-img" style="height:250px"><img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&q=80" alt="" /><span class="prop-badge">Ongoing</span></div>
+        <div class="prop-body">
+          <div class="prop-name" style="font-size:1.05rem">Harbor Commerce Plaza</div>
+          <div class="prop-loc">📍 Seattle, Washington</div>
+          <p class="text-muted mt16">A 28-story mixed commercial complex featuring premium office space and retail on the waterfront.</p>
+          <div class="prop-stats" style="margin-top:16px"><span class="prop-stat">🏗 2024–</span><span class="prop-stat">🏢 28 Floors</span><span class="prop-stat">📐 500K sqft</span></div>
+        </div>
+      </div>
+      <div class="prop-card" data-type="mixed">
+        <div class="prop-img" style="height:250px"><img src="https://images.unsplash.com/photo-1534430480872-3498386e7856?w=600&q=80" alt="" /><span class="prop-badge">Completed</span></div>
+        <div class="prop-body">
+          <div class="prop-name" style="font-size:1.05rem">Skybridge Complex</div>
+          <div class="prop-loc">📍 New York City, NY</div>
+          <p class="text-muted mt16">An iconic mixed-use development with residences, retail, dining, and sky bridges connecting three towers.</p>
+          <div class="prop-stats" style="margin-top:16px"><span class="prop-stat">🏗 2021</span><span class="prop-stat">🏢 3 Towers</span><span class="prop-stat">🏠 600 Units</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project stats -->
+    <div class="full-bg" style="padding:48px 0;border-radius:4px">
+      <div style="padding:0 40px">
+        <div class="g4">
+          <div class="stat-box"><div class="stat-n">48</div><div class="stat-l">Projects Delivered</div></div>
+          <div class="stat-box"><div class="stat-n">12M+</div><div class="stat-l">sq ft Developed</div></div>
+          <div class="stat-box"><div class="stat-n">8</div><div class="stat-l">Countries</div></div>
+          <div class="stat-box"><div class="stat-n">$2.4B</div><div class="stat-l">Total Value</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================== PAGE: ABOUT ============================== -->
+<div id="about" class="page">
+
+  <!-- HERO ABOUT -->
+  <section class="section" style="padding-bottom:60px">
+    <div class="g2-3" style="align-items:center">
+      <div>
+        <div class="section-label">Who We Are</div>
+        <h2 class="section-title">Building <em>Dreams</em><br/>Since 2004</h2>
+        <div class="gold-line"></div>
+        <p class="section-desc" style="max-width:100%;margin-bottom:20px">ShreyEstate was founded with a singular vision: to redefine luxury real estate by pairing unparalleled market expertise with deeply personal service. For over two decades, we've been the trusted partner for discerning buyers, sellers, and investors worldwide.</p>
+        <p class="section-desc" style="max-width:100%;margin-bottom:32px">Our philosophy is simple — every client deserves an extraordinary outcome. We don't just sell properties; we architect life-changing transitions.</p>
+        <a href="#" class="btn btn-gold" data-page="contact">Work With Us →</a>
+      </div>
+      <div style="position:relative">
+        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&q=80" alt="" style="width:100%;height:480px;object-fit:cover;border-radius:4px;border:1px solid var(--color-border)" />
+        <div style="position:absolute;bottom:-20px;left:-20px;background:var(--color-gold);padding:20px 28px;border-radius:4px">
+          <div style="font-family:var(--font-display);font-size:2rem;font-weight:600;color:var(--color-bg);line-height:1">18+</div>
+          <div style="font-size:0.7rem;color:var(--color-bg);letter-spacing:0.1em;text-transform:uppercase;margin-top:4px">Years of Excellence</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION VALUES -->
+  <section class="section full-bg">
+    <div class="section-label">Core Values</div>
+    <h2 class="section-title mb48">What <em>Drives</em> Us</h2>
+    <div class="g3">
+      <div class="bg-card pad24">
+        <div style="font-size:2rem;margin-bottom:14px">🎯</div>
+        <div style="font-size:0.95rem;font-weight:500;color:var(--color-white);margin-bottom:8px">Client-First</div>
+        <p class="text-muted">Every decision we make centers on your best interests. We listen, understand, and deliver beyond expectations.</p>
+      </div>
+      <div class="bg-card pad24">
+        <div style="font-size:2rem;margin-bottom:14px">💎</div>
+        <div style="font-size:0.95rem;font-weight:500;color:var(--color-white);margin-bottom:8px">Uncompromised Quality</div>
+        <p class="text-muted">We curate only the finest properties and partnerships, maintaining the highest standards in every engagement.</p>
+      </div>
+      <div class="bg-card pad24">
+        <div style="font-size:2rem;margin-bottom:14px">🤝</div>
+        <div style="font-size:0.95rem;font-weight:500;color:var(--color-white);margin-bottom:8px">Integrity & Trust</div>
+        <p class="text-muted">Transparent communication and ethical practice form the foundation of every relationship we build.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="section">
+    <div class="section-label">The People</div>
+    <h2 class="section-title mb48">Meet the <em>Team</em></h2>
+    <div class="g4">
+      <div class="team-card">
+        <div class="team-av"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=200&q=80" alt="" /></div>
+        <div class="team-nm">Alexander Kane</div>
+        <div class="team-rl">Founder & CEO</div>
+        <div class="team-bio">20+ years shaping luxury real estate markets across North America and Europe.</div>
+      </div>
+      <div class="team-card">
+        <div class="team-av"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&q=80" alt="" /></div>
+        <div class="team-nm">Natalie Chen</div>
+        <div class="team-rl">Managing Director</div>
+        <div class="team-bio">Former Goldman Sachs analyst with deep expertise in real estate investment strategy.</div>
+      </div>
+      <div class="team-card">
+        <div class="team-av"><img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&q=80" alt="" /></div>
+        <div class="team-nm">Marcus Webb</div>
+        <div class="team-rl">Head of Acquisitions</div>
+        <div class="team-bio">Specialist in off-market luxury acquisitions with $800M+ in closed transactions.</div>
+      </div>
+      <div class="team-card">
+        <div class="team-av"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=200&q=80" alt="" /></div>
+        <div class="team-nm">Priya Sharma</div>
+        <div class="team-rl">Director of Design</div>
+        <div class="team-bio">Award-winning interior architect with a portfolio spanning 3 continents.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="section full-bg">
+    <div class="g2">
+      <div>
+        <div class="section-label">Our Journey</div>
+        <h2 class="section-title mb32">Two Decades of <em>Excellence</em></h2>
+        <p class="section-desc">From a boutique Manhattan office to a global luxury real estate powerhouse.</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item"><div class="tl-year">2004</div><div class="tl-title">Foundation</div><div class="tl-desc">ShreyEstate opens its first office in Manhattan with 5 agents and a bold vision for luxury real estate.</div></div>
+        <div class="tl-item"><div class="tl-year">2010</div><div class="tl-title">National Expansion</div><div class="tl-desc">Offices open in Miami, Los Angeles, and Chicago. Portfolio exceeds $500M in managed properties.</div></div>
+        <div class="tl-item"><div class="tl-year">2015</div><div class="tl-title">International Reach</div><div class="tl-desc">Global partnerships established across Europe and Asia. Forbes names us #1 Luxury Broker.</div></div>
+        <div class="tl-item"><div class="tl-year">2020</div><div class="tl-title">Digital Transformation</div><div class="tl-desc">Launch of virtual tours and AI-powered property matching, redefining client experience.</div></div>
+        <div class="tl-item"><div class="tl-year">2024</div><div class="tl-title">Industry Leader</div><div class="tl-desc">2,400+ properties sold, $4.2B in transaction volume, recognized globally as the pinnacle of luxury real estate.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNERS -->
+  <section class="section" style="text-align:center">
+    <div class="section-label" style="justify-content:center">Trusted By</div>
+    <h2 class="section-title mb48">Our <em>Partners</em></h2>
+    <div style="display:flex;gap:32px;flex-wrap:wrap;justify-content:center;align-items:center">
+      <div class="bg-card" style="padding:20px 36px;font-family:var(--font-display);font-size:1.2rem;color:var(--color-muted)">Forbes</div>
+      <div class="bg-card" style="padding:20px 36px;font-family:var(--font-display);font-size:1.2rem;color:var(--color-muted)">Christie's</div>
+      <div class="bg-card" style="padding:20px 36px;font-family:var(--font-display);font-size:1.2rem;color:var(--color-muted)">Sotheby's</div>
+      <div class="bg-card" style="padding:20px 36px;font-family:var(--font-display);font-size:1.2rem;color:var(--color-muted)">Bloomberg</div>
+      <div class="bg-card" style="padding:20px 36px;font-family:var(--font-display);font-size:1.2rem;color:var(--color-muted)">Knight Frank</div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================== PAGE: BLOG ============================== -->
+<div id="blog" class="page">
+  <section class="section">
+    <div class="section-label">Knowledge & Insights</div>
+    <h2 class="section-title mb16">Our <em>Blog</em></h2>
+    <p class="section-desc mb48">Stay ahead with market intelligence, design inspiration, and investment strategies from our experts.</p>
+
+    <div class="ftabs">
+      <button class="ftab active">All</button>
+      <button class="ftab">Market Trends</button>
+      <button class="ftab">Interior Design</button>
+      <button class="ftab">Investment</button>
+      <button class="ftab">Lifestyle</button>
+    </div>
+
+    <div class="g3">
+      <div class="blog-card"><div class="blog-img"><img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&q=80" alt="" /></div><div class="blog-body"><div class="blog-cat">Market Trends</div><div class="blog-ttl">Luxury Real Estate Market Outlook for 2025</div><div class="blog-meta">March 15, 2025 · 5 min read</div></div></div>
+      <div class="blog-card"><div class="blog-img"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80" alt="" /></div><div class="blog-body"><div class="blog-cat">Interior Design</div><div class="blog-ttl">Top 10 Interior Trends Shaping Luxury Homes This Year</div><div class="blog-meta">March 8, 2025 · 4 min read</div></div></div>
+      <div class="blog-card"><div class="blog-img"><img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=600&q=80" alt="" /></div><div class="blog-body"><div class="blog-cat">Investment</div><div class="blog-ttl">Why Prime Real Estate Remains the Safest Long-Term Investment</div><div class="blog-meta">Feb 28, 2025 · 6 min read</div></div></div>
+      <div class="blog-card"><div class="blog-img"><img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&q=80" alt="" /></div><div class="blog-body"><div class="blog-cat">Lifestyle</div><div class="blog-ttl">Living the Penthouse Life: What to Expect at the Top</div><div class="blog-meta">Feb 20, 2025 · 3 min read</div></div></div>
+      <div class="blog-card"><div class="blog-img"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="" /></div><div class="blog-body"><div class="blog-cat">Market Trends</div><div class="blog-ttl">How Interest Rate Changes Affect the Luxury Segment</div><div class="blog-meta">Feb 12, 2025 · 5 min read</div></div></div>
+      <div class="blog-card"><div class="blog-img"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80" alt="" /></div><div class="blog-body"><div class="blog-cat">Design</div><div class="blog-ttl">Smart Home Technology: The Future of Luxury Living</div><div class="blog-meta">Jan 30, 2025 · 4 min read</div></div></div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================== PAGE: CONTACT ============================== -->
+<div id="contact" class="page">
+  <section class="section">
+    <div class="section-label">Get In Touch</div>
+    <h2 class="section-title mb16">Contact <em>Us</em></h2>
+    <p class="section-desc mb48">Our team of experts is ready to help you find your perfect property or answer any questions.</p>
+
+    <div class="g2-3">
+      <!-- LEFT: Contact Info -->
+      <div>
+        <div class="contact-card">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-lbl">Head Office</div>
+            <div class="contact-val">350 Fifth Avenue, Suite 4200<br/>New York, NY 10118</div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-lbl">Phone</div>
+            <div class="contact-val">+1 (212) 555-0180<br/>+1 (800) 555-0199 (Toll Free)</div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <div class="contact-lbl">Email</div>
+            <div class="contact-val">hello@shreyestate.com<br/>sales@shreyestate.com</div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">🕐</div>
+          <div>
+            <div class="contact-lbl">Office Hours</div>
+            <div class="contact-val">Mon – Fri: 8:00 AM – 7:00 PM<br/>Sat – Sun: 10:00 AM – 4:00 PM</div>
+          </div>
+        </div>
+
+        <!-- MAP -->
+        <div class="map-box mt16" style="margin-top:24px">
+          <div class="map-box-icon">🗺️</div>
+          <div class="map-box-txt">350 Fifth Avenue, New York, NY</div>
+          <a href="https://maps.google.com" target="_blank" class="btn btn-outline" style="margin-top:8px">Open in Maps →</a>
+        </div>
+      </div>
+
+      <!-- RIGHT: Contact Form -->
+      <div class="bg-card pad24">
+        <h3 style="font-family:var(--font-display);font-size:1.5rem;font-weight:400;color:var(--color-white);margin-bottom:24px">Send a <em style="font-style:italic;color:var(--color-gold)">Message</em></h3>
+        <form onsubmit="submitContact(event)">
+          <div class="g2" style="gap:16px">
+            <div class="form-g"><label class="form-lbl">First Name</label><input class="form-in" placeholder="John" required /></div>
+            <div class="form-g"><label class="form-lbl">Last Name</label><input class="form-in" placeholder="Smith" required /></div>
+          </div>
+          <div class="form-g"><label class="form-lbl">Email</label><input class="form-in" type="email" placeholder="john@example.com" required /></div>
+          <div class="form-g"><label class="form-lbl">Phone</label><input class="form-in" type="tel" placeholder="+1 (555) 000-0000" /></div>
+          <div class="form-g">
+            <label class="form-lbl">I'm Interested In</label>
+            <select class="form-sel">
+              <option>Buying a Property</option>
+              <option>Selling a Property</option>
+              <option>Property Investment</option>
+              <option>Property Management</option>
+              <option>General Inquiry</option>
+            </select>
+          </div>
+          <div class="form-g"><label class="form-lbl">Budget Range</label>
+            <select class="form-sel"><option>Under $500K</option><option>$500K – $1M</option><option>$1M – $3M</option><option>$3M – $5M</option><option>$5M+</option></select>
+          </div>
+          <div class="form-g"><label class="form-lbl">Message</label><textarea class="form-ta" placeholder="Tell us about your requirements..."></textarea></div>
+          <button class="btn btn-gold submit-btn" type="submit" style="width:100%;justify-content:center">Send Message →</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFICES -->
+  <section class="section full-bg">
+    <div class="section-label">Locations</div>
+    <h2 class="section-title mb48">Our <em>Offices</em></h2>
+    <div class="g4">
+      <div class="bg-card pad24">
+        <div style="font-size:1.5rem;margin-bottom:12px">🗽</div>
+        <div style="font-weight:500;color:var(--color-white);margin-bottom:6px">New York</div>
+        <div class="text-muted">350 Fifth Avenue, Suite 4200<br/>New York, NY 10118<br/>+1 (212) 555-0180</div>
+      </div>
+      <div class="bg-card pad24">
+        <div style="font-size:1.5rem;margin-bottom:12px">🌴</div>
+        <div style="font-weight:500;color:var(--color-white);margin-bottom:6px">Miami</div>
+        <div class="text-muted">1221 Brickell Avenue<br/>Miami, FL 33131<br/>+1 (305) 555-0145</div>
+      </div>
+      <div class="bg-card pad24">
+        <div style="font-size:1.5rem;margin-bottom:12px">🌅</div>
+        <div style="font-weight:500;color:var(--color-white);margin-bottom:6px">Los Angeles</div>
+        <div class="text-muted">9200 Sunset Blvd, Suite 500<br/>West Hollywood, CA 90069<br/>+1 (310) 555-0167</div>
+      </div>
+      <div class="bg-card pad24">
+        <div style="font-size:1.5rem;margin-bottom:12px">🏙️</div>
+        <div style="font-weight:500;color:var(--color-white);margin-bottom:6px">Chicago</div>
+        <div class="text-muted">875 N Michigan Avenue<br/>Chicago, IL 60611<br/>+1 (312) 555-0123</div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ===== FOOTER (Shared) ===== -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo">Lux<span>Estate</span></div>
+      <p class="footer-desc">The world's premier luxury real estate agency, trusted by discerning clients across 8 countries for over 18 years.</p>
+      <div class="social-links">
+        <a class="social-lnk" href="#" title="Instagram">ig</a>
+        <a class="social-lnk" href="#" title="LinkedIn">in</a>
+        <a class="social-lnk" href="#" title="Twitter">tw</a>
+        <a class="social-lnk" href="#" title="Facebook">fb</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-h">Quick Links</div>
+      <ul class="footer-ul">
+        <li><a href="#" data-page="home">Home</a></li>
+        <li><a href="#" data-page="properties">Properties</a></li>
+        <li><a href="#" data-page="projects">Projects</a></li>
+        <li><a href="#" data-page="about">About Us</a></li>
+        <li><a href="#" data-page="blog">Blog</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-h">Services</div>
+      <ul class="footer-ul">
+        <li><a href="#">Property Sales</a></li>
+        <li><a href="#">Property Buying</a></li>
+        <li><a href="#">Property Management</a></li>
+        <li><a href="#">Investment Advisory</a></li>
+        <li><a href="#">Interior Design</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-h">Newsletter</div>
+      <p style="font-size:0.8rem;color:var(--color-muted);margin-bottom:16px;line-height:1.7">Get exclusive listings and market insights delivered weekly.</p>
+      <form onsubmit="submitNewsletter(event)" style="display:flex;flex-direction:column;gap:10px">
+        <input class="form-in" placeholder="Your email" required />
+        <button class="btn btn-gold" type="submit" style="justify-content:center">Subscribe</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-bot">
+    <div>© 2025 ShreyEstate. All rights reserved.</div>
+    <div style="display:flex;gap:24px">
+      <a href="#" style="color:var(--color-muted)">Privacy Policy</a>
+      <a href="#" style="color:var(--color-muted)">Terms of Service</a>
+      <a href="#" style="color:var(--color-muted)">Cookie Policy</a>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
